@@ -217,10 +217,13 @@ L'APK della radio viene incluso da solo se `golf-autoradio` è già compilata ne
 
 ## Licenza e crediti
 
-© 2026 Paolo Prandoni. Tutti i diritti riservati: per ora il codice non ha una licenza libera. Si può leggere e studiare; per altri usi apri una *issue*.
+© 2026 Paolo Prandoni, [licenza MIT](LICENSE): puoi usarlo, modificarlo e ridistribuirlo, anche per lavoro, lasciando la nota di copyright. È fornito così com'è, senza garanzie.
+
+Le parti di altri restano con la loro licenza:
 
 - Mappe, limiti e caselli: © [OpenStreetMap](https://www.openstreetmap.org/copyright) contributors, licenza ODbL (anche per `app/src/main/assets/caselli.csv`).
-- Vista 3D: [three.js](https://threejs.org) e [OpenFreeMap](https://openfreemap.org); meteo di [Open-Meteo](https://open-meteo.com).
+- Icone: [Material Icons](https://github.com/google/material-design-icons), licenza Apache 2.0.
+- Vista 3D: [three.js](https://threejs.org) (licenza MIT, testo dentro `vista3d.html`) e [OpenFreeMap](https://openfreemap.org); meteo di [Open-Meteo](https://open-meteo.com).
 - Permessi della radio: [Shizuku](https://shizuku.rikka.app/), come riserva.
 
 Volkswagen, Golf, Android Auto, Google Maps, Waze e UnipolMove sono marchi dei rispettivi proprietari: questo progetto non ha legami con loro.

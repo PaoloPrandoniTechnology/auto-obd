@@ -305,7 +305,7 @@ private fun Elenco(a: MainActivity, imp: Impostazioni, allarmi: List<Allarme>, t
         }
         Text("Auto OBD", color = C.testo, fontSize = 17.sp, fontWeight = FontWeight.SemiBold, modifier = Modifier.padding(top = 12.dp))
         Nota("Versione ${a.versione()}")
-        Nota("© 2026 Paolo Prandoni. Tutti i diritti riservati.", Modifier.padding(top = 2.dp))
+        Nota("© 2026 Paolo Prandoni. Licenza MIT.", Modifier.padding(top = 2.dp))
     }
 }
 
