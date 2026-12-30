@@ -1,0 +1,8 @@
+{
+  "name": "vista3d",
+  "private": true,
+  "scripts": { "build": "node prova.js && node build.js" },
+  "dependencies": { "@mapbox/vector-tile": "^2.0.3", "earcut": "^3.0.1", "pbf": "^4.0.1", "three": "^0.170.0" },
+  "devDependencies": { "esbuild": "^0.25.0" },
+  "type": "module"
+}

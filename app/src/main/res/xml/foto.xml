@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- solo la cartella delle foto del distributore, condivisa con la fotocamera di sistema -->
+<paths><cache-path name="foto" path="foto/" /></paths>

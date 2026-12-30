@@ -1,0 +1,6 @@
+build/
+app/build/
+.gradle/
+local.properties
+*.apk
+vista3d/node_modules/
